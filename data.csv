@@ -1,0 +1,33 @@
+App_Name,Package_Name,Publisher,Status,Risk_Score,Flagged_Reason,Downloads
+YONO SBI: The Mobile Banking and Lifestyle App,com.sbi.lotusintouch,State Bank of India,Legit,0,None,100,000,000+
+SBI KYC Update - Quick Verify,com.sbi.kyc.verification.update,SBI Services Pvt Ltd,Fake,98,Publisher mismatch; Suspicious 'KYC' keyword,500+
+SBI Account Unblocker,com.support.sbi.unblock,Quick Helpdesk,Fake,95,Publisher mismatch; High-risk 'Unblock' keyword,100+
+HDFC Bank MobileBanking,com.snapwork.hdfc,HDFC Bank Ltd.,Legit,0,None,50,000,000+
+HDFC Quick Support & Loans,com.hdfc.loan.assist.quick,HDFC Loan Dept,Fake,88,Unverified Publisher; Predatory Loan pattern,1,000+
+HDFC Netbanking Activator,net.web.hdfc.activator,Web Solutions,Fake,92,Package name anomaly; Unauthorized wrapper,50+
+iMobile Pay by ICICI Bank,com.csam.icici.bank.imobile,ICICI Bank Ltd.,Legit,0,None,50,000,000+
+ICICI Rewards Redemption,com.icici.points.redeem.offer,ICICI Promo Offer,Fake,92,Suspicious 'Rewards' keyword; Phishing risk,100+
+ICICI KYC Suspended Fix,com.urgent.kyc.icici,KYC Support Team,Fake,99,Urgency keyword 'Suspended'; Publisher mismatch,10+
+Axis Mobile,com.axis.mobile,Axis Bank Ltd.,Legit,0,None,50,000,000+
+Ax1s Bank Customer Care,com.ax1s.support.chat,Ax1s Helpdesk,Fake,98,Typosquatting ('1' vs 'i'); Phishing risk,500+
+Kotak-811 & Mobile Banking,com.msf.kbank.mobile,Kotak Mahindra Bank Ltd.,Legit,0,None,50,000,000+
+Kotak 811 Zero Balance Open,com.affiliate.kotak.open,Affiliate Marketing Hub,Fake,85,Unauthorized affiliate app; Publisher mismatch,10,000+
+PNB One,com.pnb.one,Punjab National Bank,Legit,0,None,10,000,000+
+PNB Passbook Update,com.pnb.passbook.update.new,Dev PNB Helpers,Fake,90,Fake Update mechanism; Publisher mismatch,1,000+
+bob World,com.bankofbaroda.mconnect,Bank of Baroda,Legit,0,None,50,000,000+
+bob World Login Helper,com.guide.bob.world.login,Guide Apps 2024,Fake,75,Guide disguised as app; Adware risk,5,000+
+Paytm: Secure UPI Payments,net.one97.paytm,Paytm - One97 Communications Ltd.,Legit,0,None,500,000,000+
+Paytm Cash-back Offer 2025,net.paytm.offer.cashback.win,Paytm Promo,Fake,99,Suspicious 'Cashback' keyword; Scam pattern,200+
+Paytm KYC Suspended,com.paytm.block.verify,Service Center,Fake,96,Fear-tactic keyword 'Suspended'; Publisher mismatch,100+
+PhonePe UPI, Payment, Recharge,com.phonepe.app,PhonePe,Legit,0,None,500,000,000+
+PhonePe Wallet Upgrade,com.phonepe.wallet.kyc,PhonePe Updates,Fake,85,Package name anomaly; Publisher mismatch,1,000+
+Google Pay: Secure UPI payment,com.google.android.apps.nbu.paisa.user,Google LLC,Legit,0,None,1,000,000,000+
+GPay Scratch Card Generator,com.luck.gpay.scratch.win,Lucky Apps,Fake,95,Gambling pattern; Brand impersonation,10,000+
+Canara ai1 - Mobile Banking,com.canarabank.mobility,Canara Bank,Legit,0,None,10,000,000+
+Canara Debit Card Unblock,com.canara.card.support,Card Services,Fake,94,High-risk 'Unblock' keyword; Phishing,50+
+Union Bank Vyom,com.infrasofttech.unionbank,Union Bank of India,Legit,0,None,10,000,000+
+Union Vyom Update Manager,com.union.vyom.update,Soft Tech Updates,Fake,89,Fake System Update; Publisher mismatch,200+
+IDFC FIRST Bank Mobile Banking,com.idfcfirstbank.optimus,IDFC FIRST Bank,Legit,0,None,10,000,000+
+IDFC Personal Loan Instant,com.loan.instant.idfc,Quick Money Lenders,Fake,91,Predatory Loan; Publisher mismatch,5,000+
+IndusMobile,com.mgs.indusindbank,IndusInd Bank,Legit,0,None,5,000,000+
+Indusind Credit Card Apply,com.apply.credit.indus,Credit Agents,Fake,80,Data harvesting risk; Publisher mismatch,1,000+

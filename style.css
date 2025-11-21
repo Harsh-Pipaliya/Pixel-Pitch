@@ -1,0 +1,202 @@
+ * {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Ubuntu', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  min-height: 100vh;
+  background-color: #f9f3e9;
+  background-image: url("back.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: flex-start;
+  color: #f9f3e9;
+}
+
+.page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  flex: 1 0 auto;
+  padding: 3.5rem 2rem 2rem;
+  gap: 2rem;
+  transition: padding 0.6s ease, gap 0.6s ease, align-items 0.6s ease, justify-content 0.6s ease;
+}
+
+.app-title {
+  font-size: clamp(2.4rem, 5vw, 3.2rem);
+  font-weight: 700;
+  color: #f9f3e9;
+  text-align: center;
+  text-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+  align-self: center;
+  transition: font-size 0.6s ease, transform 0.6s ease, text-align 0.6s ease, align-self 0.6s ease;
+}
+
+.glass-input-wrapper {
+  position: relative;
+  display: inline-flex;
+  width: min-content;
+  border-radius: 999px;
+  transition: transform 0.6s ease;
+}
+
+.glass-input-wrapper::before {
+  content: "";
+  position: absolute;
+  inset: 4px;
+  border-radius: inherit;
+  background: radial-gradient(circle at 30% 50%, rgba(255, 255, 255, 0.35), transparent 65%);
+  opacity: 0;
+  filter: blur(5px);
+  z-index: -1;
+  transition: opacity 0.2s ease, transform 0.2s ease, filter 0.2s ease;
+}
+
+.glass-input-wrapper:focus-within::before {
+  opacity: 0.8;
+  transform: scale(1);
+}
+.glass-input {
+  width: min(340px, 80vw);
+  padding: 0.9rem 1.1rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(3px);
+  -webkit-backdrop-filter: blur(3px);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow:
+    0 4px 14px rgba(0, 0, 0, 0.14),
+    inset 0 1px 0 rgba(255, 255, 255, 0.28);
+  color: #f9f3e9;
+  font-size: 1rem;
+  outline: none;
+  transition: box-shadow 0.2s ease, transform 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+}
+
+.glass-input::placeholder {
+  color: rgba(249, 243, 233, 0.7);
+}
+
+.glass-input:hover {
+  background: rgba(255, 255, 255, 0.09);
+  border-color: rgba(255, 255, 255, 0.28);
+  box-shadow:
+    0 8px 22px rgba(0, 0, 0, 0.2),
+    inset 0 1px 0 rgba(255, 255, 255, 0.4),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.12);
+  transform: translateY(-1px);
+}
+
+.glass-input:focus {
+  background: rgba(255, 255, 255, 0.16);
+  border-color: rgba(255, 255, 255, 0.6);
+  box-shadow:
+    0 14px 34px rgba(0, 0, 0, 0.28),
+    inset 0 1px 0 rgba(255, 255, 255, 0.55),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.2),
+    inset 0 0 6px rgba(255, 255, 255, 0.42);
+  transform: translateY(-2px);
+}
+
+/* Layout after search: input glides up, heading moves to top-right */
+body.results-active .page {
+  align-items: stretch;
+  justify-content: flex-start;
+  padding: 1.5rem 2rem 2rem;
+  gap: 1.25rem;
+}
+
+body.results-active .app-title {
+  font-size: clamp(1.8rem, 3.4vw, 2.4rem);
+  text-align: right;
+  align-self: flex-end;
+  transform: translateY(0.2rem);
+}
+
+body.results-active .glass-input-wrapper {
+  transform: translateY(-2.5rem);
+}
+
+.results-panel {
+  width: min(960px, 94vw);
+  margin: 0 auto;
+  opacity: 0;
+  transform: translateY(40px);
+  transition:
+    opacity 0.6s ease,
+    transform 0.6s ease;
+  pointer-events: none;
+}
+
+.results-table-wrapper {
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 28px;
+  padding: 1.4rem;
+  box-shadow:
+    0 20px 60px rgba(0, 0, 0, 0.4),
+    inset 0 1px 0 rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(32px);
+  -webkit-backdrop-filter: blur(32px);
+}
+
+.results-table {
+  width: 100%;
+  border-collapse: collapse;
+  color: #f9f3e9;
+  font-size: 0.95rem;
+}
+
+.results-table th,
+.results-table td {
+  padding: 0.9rem 0.75rem;
+  text-align: left;
+}
+
+.results-table th {
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.8rem;
+  color: rgba(249, 243, 233, 0.8);
+  border-bottom: 1px solid rgba(249, 243, 233, 0.2);
+}
+
+.results-table tbody tr {
+  transition: background 0.3s ease;
+}
+
+.results-table tbody tr:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.results-table td:last-child {
+  font-weight: 600;
+  color: #ffe4c4;
+}
+
+body.results-active .results-panel {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+  animation: panel-rise 0.8s ease both;
+}
+
+@keyframes panel-rise {
+  0% {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
